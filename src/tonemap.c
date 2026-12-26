@@ -458,11 +458,11 @@ bool vspl_tonemap_map_bl_frame(TMData *tm_data, VSFrameContext *frameCtx, VSCore
 
         dovi_rpu_free(rpu);
     }
+#endif
 
     pl_color_space_infer_map(src_pl_csp, tm_data->dst_pl_csp);
 
     return true;
-#endif
 }
 
 void vspl_tonemap_free_nodes(const VSAPI *vsapi, const TMData *tm_data)
